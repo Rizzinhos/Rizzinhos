@@ -1,42 +1,64 @@
 <p align="center"><img src="assets/banner.svg" alt="Rizzinhos" width="100%" /></p>
-<h3 align="center">Computer Engineering student · Full-stack &amp; databases · VP at Apuama Júnior</h3>
-<p align="center"><i>Software, databases, networks, and a bit of game dev on the side.</i></p>
+<h3 align="center">Computer Engineering Student · Vice President @ Apuama Júnior · Networks, Security &amp; AI</h3>
+<p align="center"><i>Where networks, security and people meet, with a bit of game dev on the side.</i></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/orizzi-r87/"><img src="https://img.shields.io/badge/LinkedIn-orizzi--r87-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Rizzinhos"><img src="https://img.shields.io/badge/GitHub-Rizzinhos-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ```text
 $ whoami
 rizzinhos
 
-$ cat status.txt
-role     : Computer Engineering student + Vice President @ Apuama Júnior
-focus    : full-stack, PostgreSQL, networks, product thinking
+$ cat who_am_i.txt
+name     : Eduardo Rizzi Rodrigues
+alias    : Rizzinhos (Rizzi + "risinhos", little laughs)
+studies  : Computer Engineering @ UFGD (Brazil)
+roles    : VP @ Apuama Júnior · Lead Coordinator @ SIC (UFGD)
+focus    : software, web, design, games, networks, security, AI, people
 mode     : building things, shipping things, documenting things
 status   : open to freelance and project work 🟢
 ```
 
-<h3 align="left">About me:</h3>
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-- 🎓 Computer Engineering student at **UFGD** (Brazil), with a focus on computer networks.
+<h3 align="left">Who am I?</h3>
+
+I'm Eduardo, a Computer Engineering student from Brazil who likes building things and understanding the people who use them.
+
+**Why "Rizzinhos"?** It's a double pun. It plays on my surname, **Rizzi**, and on *risinhos*, Brazilian Portuguese for "little laughs". The people around me at university see someone very serious about the work, but also cheerful and good-humored, and the nickname stuck. It's the name I use online and the one you'll find across my projects.
+
+- 🎓 Computer Engineering student at **UFGD** (Brazil), working where **networks, security and people meet**.
+- 💻 I work across the digital side of things: **software, websites and design**.
 - 🏢 **Vice President of Apuama Júnior**, the computer engineering junior enterprise at my university. I also train the projects team on how to run client projects.
+- 🗓️ **Lead Coordinator** of **[SIC](https://www.instagram.com/sic.dourados/)** (Semana Integrada à Computação), the computing week at UFGD. I was also the main contact with companies and brought in event sponsors, including **GitHub** and **John Deere**.
 - 🧱 **Product first, code second**: understand the problem, write it down, then pick the stack.
 - 🎮 Former **Roblox game developer**, now working on a game of my own with an **ASCII** look.
-- 📡 Studying **latency and networks** in the **GeoPing** project.
-- 🧠 One foot in communication and psychology: one of my published studies, back in high school, was about **Nonviolent Communication** (Marshall Rosenberg).
+- 📡 Researching **latency** in the **GeoPing** project.
+- 🧠 One foot in communication and psychology: courses in **Communication** and **Positive Psychology**, and a study published back in high school on **Nonviolent Communication** (Marshall Rosenberg).
+
+<h3 align="left">Currently studying:</h3>
+
+- 🔐 **Cybersecurity**
+- 🤖 **Artificial intelligence**
+- 🛡️ **Network security**
+- ⚡ **Network performance**
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> </p>
+<p align="center"><img src="assets/tools.svg" alt="Web: JavaScript, TypeScript, HTML5, CSS, React, Node.js, Express. Systems: C, C++, Arduino, Linux, Bash. Data and AI: Python, PostgreSQL, MySQL, Pandas, PyTorch. Tools: Git, Docker, Nginx, Grafana, Figma, Blender, Roblox Studio. Leveling up: cybersecurity, artificial intelligence, network security, network performance." width="100%" /></p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## 🔭 Currently on the radar
 
 - 🧪 **GeoPing**: latency research.
 - 🕹️ **ASCII project**: an original game with an ASCII aesthetic.
-- 🏢 **Apuama Júnior**: client projects, documentation, and team training.
+- 🏢 **Apuama Júnior** and **SIC**: client projects, documentation, team training, and event organization.
 
 ## 📫 Need a dev? Let's talk.
 
@@ -49,8 +71,4 @@ Got a project, a bug that won't die, or an idea that needs a builder? Reach me o
 
 <p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=rizzinhos&layout=compact&locale=en&hide_border=true&bg_color=0d1117&title_color=c96bc9&text_color=c9d1d9" alt="Top languages" /></p>
 
-<div align="center">
-
-<sub>Built with coffee, SQL, and a little stubbornness.</sub>
-
-</div>
+<p align="center"><img src="assets/footer.svg" alt="Built with coffee, SQL, and a little stubbornness. To be continued." width="100%" /></p>
