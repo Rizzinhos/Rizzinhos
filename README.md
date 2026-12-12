@@ -15,7 +15,7 @@ rizzinhos
 
 $ cat who_am_i.txt
 name     : Eduardo Rizzi Rodrigues
-alias    : Rizzinhos (Rizzi + "risinhos", little laughs)
+alias    : Rizzinhos (Rizzi + "nhos" = Rizzinhos)
 studies  : Computer Engineering @ UFGD (Brazil)
 roles    : VP @ Apuama Júnior · Lead Coordinator @ SIC (UFGD)
 focus    : software, web, design, games, networks, security, AI, people
@@ -31,21 +31,22 @@ I'm Eduardo, a Computer Engineering student from Brazil who likes building thing
 
 **Why "Rizzinhos"?** It's a double pun. It plays on my surname, **Rizzi**, and on *risinhos*, Brazilian Portuguese for "little laughs". The people around me at university see someone very serious about the work, but also cheerful and good-humored, and the nickname stuck. It's the name I use online and the one you'll find across my projects.
 
-- 🎓 Computer Engineering student at **UFGD** (Brazil), working where **networks, security and people meet**.
+- 🎓 Computer Engineering student at **UFGD** (Brazil).
 - 💻 I work across the digital side of things: **software, websites and design**.
-- 🏢 **Vice President of Apuama Júnior**, the computer engineering junior enterprise at my university. I also train the projects team on how to run client projects.
+- 🏢 **Vice President of Apuama Júnior**, the computer engineering junior enterprise at my university. I also train the operational team on how to run client projects.
 - 🗓️ **Lead Coordinator** of **[SIC](https://www.instagram.com/sic.dourados/)** (Semana Integrada à Computação), the computing week at UFGD. I was also the main contact with companies and brought in event sponsors, including **GitHub** and **John Deere**.
 - 🧱 **Product first, code second**: understand the problem, write it down, then pick the stack.
 - 🎮 Former **Roblox game developer**, now working on a game of my own with an **ASCII** look.
-- 📡 Researching **latency** in the **GeoPing** project.
+- 📡 Researching my undergraduate thesis (**TCC**) on **online tracking, profiling and influence**
 - 🧠 One foot in communication and psychology: courses in **Communication** and **Positive Psychology**, and a study published back in high school on **Nonviolent Communication** (Marshall Rosenberg).
 
-<h3 align="left">Currently studying:</h3>
+<h3 align="left">Currently studying and exploring:</h3>
 
-- 🔐 **Cybersecurity**
-- 🤖 **Artificial intelligence**
-- 🛡️ **Network security**
-- ⚡ **Network performance**
+- 🔐 **Cybersecurity**: how systems get attacked, and how to defend them.
+- 🌐 **Network security and performance**: keeping networks safe, fast and measurable.
+- 🤖 **Artificial intelligence**: how it works, and how it shapes what people see and do online.
+- 🎮 **Game development**: building worlds, stories and interactions, from Roblox to my own ASCII game.
+- 🧠 **Computing and society**: how tracking, algorithms and online communities affect behavior, the theme of my thesis.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
